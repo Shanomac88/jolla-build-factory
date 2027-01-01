@@ -2,6 +2,8 @@
 
 I built this workflow to generate, build and verify native Sailfish OS RPMs for ARM64. Its first template is a small information app. The factory records the app metadata and source snapshot so a build result can be checked against the exact project revision submitted.
 
+[**Praxis · Zwei ARM64-Pakete bauen und eine veraltete Version erkennen**](Paketbau.md)
+
 [Deutsch · Eine kleine Sailfish-App bauen und das RPM prüfen](Nachbau.md)
 
 ```mermaid
