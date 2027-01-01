@@ -15,6 +15,19 @@ flowchart LR
     E --> F[Package download]
 ```
 
+## Einstieg auf Deutsch
+
+Die Build Factory soll auf die Frage antworten, ob **genau der eingereichte Quellstand** als installierbare App auf einem Jolla-Gerät angekommen ist. Der veröffentlichte Praxisweg baut zwei Fassungen mit unterschiedlichen Texten. So kannst du erkennen, ob aus Versehen ein älteres Paket auf dem Gerät landet.
+
+| Begriff | Bedeutung beim Nachbau |
+| --- | --- |
+| QML | Beschreibt die sichtbare Oberfläche. [FirstPage.qml](FirstPage.qml) ist die öffentliche Infoseite des Beispiels. |
+| Sailfish SDK | Liefert das Projektgerüst und die Werkzeuge, die Quellcode für Sailfish OS bauen. |
+| ARM64 oder aarch64 | Zielarchitektur für den hier beschriebenen 64-Bit-Paketbau. |
+| RPM | Installierbare Paketdatei. Name, Version, Architektur und enthaltene Dateien lassen sich am Rechner prüfen. |
+
+**Starte auf dem Rechner** · Öffne den [Paketbau](Paketbau.md), richte das SDK ein und baue zuerst die unveränderte Vorlage. Tausche dann die Infoseite aus. Wenn du das Paket erzeugt hast, vergleiche den darin enthaltenen Text mit der Quelldatei. Damit kannst du den wichtigsten Teil bis zur Paketprüfung ohne Telefon nachvollziehen. Der Start auf einem passenden Jolla-Testgerät ist ein eigener, anschließender Prüfschritt.
+
 ## Build and verification
 
 1. Define the app name, package identifier, version and content, then archive the generated source.
